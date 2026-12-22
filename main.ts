@@ -1,4 +1,5 @@
-// Breadth-Gated Momentum Rider C: deterministic hourly-bar paper-trading bot for make.fun's solana-bars-1h
+// Breadth-Gated Momentum Rider C (top-2, 6-bar rotation, gentler exposure gate):
+// deterministic hourly-bar paper-trading bot for make.fun's solana-bars-1h
 // template (7 Solana assets, $10,000 paper USDC, long only, 25% max weight per asset,
 // 10bps fee + 5bps slippage, orders decided on bar k fill at bar k+1 open).
 //
